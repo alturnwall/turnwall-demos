@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js"> <!--<![endif]-->
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title></title>
+  <meta name="description" content="">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Place favicon.ico and apple-touch-icon.png in the root directory -->
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/main.css">
+  <script src="js/vendor/modernizr-2.6.2.min.js"></script>
+</head>
+<body>
+<!--[if lt IE 7]>
+<p class="browsehappy">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience.</p>
+<![endif]-->
+
+
+
+
+
+
+
+
+
+
+
+<!-- 
+Add your site or application content here 
+-->
+
+
+<div class="gd-section"> 
+  <div class="gd-center">
+    
+    <hr>
+    <!-- In case you're wondering, this <hr> is a "horizonal rule" element. It just adds a line across the page  -->
+
+    <h3>Grid Examples</h3>
+    <p>This long block of text is included as a reference to mark the width of it's containing element: <code>&lt;div class="gdcenter"&gt;</code>. Notice where the text begins and ends on the left and right? This is the limit of the containing <code>div</code> element. Take a look at the code in your editing program or using your browser's element inspector. Notice how this text is a direct child of <code>&lt;div class="gdcenter"&gt;</code>?</p>
+    <p>Also look at the grid examples below. Notice how that entire block of code is inside a <code>&lt;div class="row"&gt;</code> element? That row class gives us a negative margin on both the left and right side equal to the width of the outer margins on the first and last elements in each row, allowing the blocks to perfectly fit into each row.</p>
+    <p>When one element is inside another, we call it a <i>nested</i> element. More specifically, each item <i>nested</i> inside of another is a <i>child</i> or <i>descendant</i> of outer element, which can be referred to as it's <i>parent</i> or <i>ancestor</i>.</p>
+    <p>For this grid to work properly, any nested elements inside of another grid element must also be nested within a row, in order to give it the correct margin space.</p>
+
+    <!-- Start the example of the fixed, width column-based grid -->
+    <div class="row">
+      <div class="col12 example">12</div>
+
+      <div class="col6 example">6 column</div>
+      <div class="col6 example">6 column</div>
+
+      <div class="col4 example">4 column</div>
+      <div class="col4 example">4 column</div>
+      <div class="col4 example">4 column</div>
+
+      <div class="col3 example">3 column</div>
+      <div class="col3 example">3 column</div>
+      <div class="col3 example">3 column</div>
+      <div class="col3 example">3 column</div>
+
+      <div class="col2 example">2 column</div>
+      <div class="col2 example">2 column</div>
+      <div class="col2 example">2 column</div>
+      <div class="col2 example">2 column</div>
+      <div class="col2 example">2 column</div>
+      <div class="col2 example">2 column</div>
+
+      <div class="col1 example">1 column</div>
+      <div class="col11 example">11 column</div>
+
+      <div class="col2 example">2 column</div>
+      <div class="col10 example">10 column</div>
+
+      <div class="col3 example">3 column</div>
+      <div class="col9 example">9 column</div>
+
+      <div class="col4 example">4 column</div>
+      <div class="col8 example">8 column</div>
+
+      <div class="col5 example">5 column</div>
+      <div class="col7 example">7 column</div>
+    </div>
+
+  </div>
+</div>
+
+<div class="gd-section"> 
+  <div class="gd-center">
+    <hr>
+    <h4>Understanding Nesting</h4>
+    <p>Notice in this first example of the grid block below, how the first column does not align to the left hand side of this text block? Use your element inspector to see what's going on.</p>
+    <div class="col4 example">4 column example: this is not aligned with text above, since it's not nested in a row</div>
+    <div class="col4 example">4 column example</div>
+    <div class="col4 example">4 column example: this block does not fit on the same row as the blocks above because it is not nested in a row, therefore does not have enough space to stay on the same line.</div>
+  </div>
+</div>
+
+<div class="gd-section"> 
+  <div class="gd-center">
+    <hr>
+    <p>Versus this example, the left side of the boxs sits left-aligned to this text. That's because these example blocks are correctly <i>nested</i> within a <code>&lt;div class="row"&gt;</code>, which has a negative margin on either side, allowing for the extra margins on each column element.</p>
+    <p>Use your element inspector to see what's happening with the margins.</p>
+    <div class="row">
+      <div class="col4 example">4 column example: this is left-aligned with the text above, since it's nested in a row.</div>
+      <div class="col4 example">4 column example</div>
+      <div class="col4 example">4 column example: this block now sits on the same line as the other two, because it's correctly nested inside a row.</div>
+    </div>
+  </div>
+</div>
+
+<div class="gd-section"> 
+  <div class="gd-center">
+    <hr>
+    <p>Here are some more examples:</p>
+
+    <div class="row">
+      <div class="col8 contain-example">
+        <p>8 column container: This example correctly contains a row, so the two child example blocks perfectly fit inside their parent</p>
+        <div class="row">
+          <div class="col4 example">4 column example</div>
+          <div class="col4 example">4 column example</div>
+        </div>
+      </div>
+      <div class="col4 example">4 column example</div>
+    </div>
+
+    <div class="row">
+      <div class="col8 contain-example">
+        <p>8 column container. This example does not have a row inside it, so the two example blocks don't fit in the space.</p>
+          <div class="col4 example">4 column example</div>
+          <div class="col4 example">4 column example</div>
+      </div>
+      <div class="col4 example">4 column example</div>
+    </div>
+  
+  </div>
+</div>
+
+
+<div class="gd-section pad-small"> 
+  <hr>
+  <!-- 
+    Hey, notice the placement of this <hr> 
+    Since it's inside the gd-section and NOT the gd-center, it's going to span the whole page width
+  -->
+  <div class="gd-center">
+    <h3>Below are some examples of possible layouts:</h3>
+    <p>Take a look at how they're constructed using your element inspector tool. These will help you form your layouts.</p>
+  </div>
+</div>
+
+
+
+<div class="gd-section light-grey pad-large"> 
+  <div class="gd-center">
+    
+    <div class="row">
+      <div class="col12 example">
+        <h4>Example Content</h4>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col2 example"><p>Example Content</p></div>
+      <div class="col2 example"><p>Example Content</p></div>
+      <div class="col2 example"><p>Example Content</p></div>
+    </div>
+
+    <div class="row right">
+      <div class="col9">        
+        <div class="row">
+          <div class="col6 example">
+            <p>This example is using the class "right" on the row to position the whole column on the right side of the page. Still, the width of the whole row is determined by the first element inside of it that has a column width defined.</p>
+          </div>
+          <div class="col3 example"><p>Example Content</p></div>
+        </div>
+      </div>
+    </div>
+  
+  </div>
+</div>
+
+
+
+<div class="gd-section pad-large"> 
+  <div class="gd-center">
+    
+    <div class="row">
+      <div class="col12 example"><h4>Example Content</h4></div>
+    </div>
+
+    <div class="row"> 
+      <div class="col8 contain-example">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+        <div class="row">
+          <div class="col5 example"><p>Example Content</p></div>
+          <div class="col3 example"><p>Example Content</p></div>
+        </div>
+      </div>
+      <div class="col4 contain-example">
+        <p>Example Content</p>
+        <div class="row">
+          <div class="col2 example"><p>Example Content</p></div>
+          <div class="col2 example"><p>Example Content</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col3 example"><p>Example Content</p></div>
+      <div class="col3 example"><p>Example Content</p></div>
+      <div class="col3 example"><p>Example Content</p></div>
+      <div class="col3 example"><p>Example Content</p></div>
+    </div>
+  
+  </div>
+</div>
+
+
+<div class="gd-section pad-large light-grey"> 
+  <div class="gd-center">
+    
+    <div class="row">
+      <div class="col12"><h4>Example Content</h4></div>
+    </div>
+
+    <div class="row"> 
+      <div class="col8">
+        <p>This is the exact same layout as above, but with fewer visble "example" boxes surrouding the content.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+        <div class="row">
+          <div class="col5 example"><p>Example Content</p></div>
+          <div class="col3 example"><p>Example Content</p></div>
+        </div>
+      </div>
+      <div class="col4">
+        <p>Example Content</p>
+        <div class="row">
+          <div class="col2 example"><p>Example Content</p></div>
+          <div class="col2 example"><p>Example Content</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col3"><p>Example Content</p></div>
+      <div class="col3"><p>Example Content</p></div>
+      <div class="col3"><p>Example Content</p></div>
+      <div class="col3"><p>Example Content</p></div>
+    </div>
+  
+  </div>
+</div>
+
+
+<div class="gd-section pad-small"> 
+  <div class="gd-center">
+    <h3>Moving on to percentage-based layouts:</h3>
+    <p>These 4 divs are the "gd-3" class, and...</p>
+    <div class="gd-3 gd-example"><p>Example Content</p></div>
+    <div class="gd-3 gd-example"><p>Example Content</p></div>
+    <div class="gd-3 gd-example"><p>Example Content</p></div>
+    <div class="gd-3 gd-example"><p>Example Content</p></div>
+  </div>
+</div>
+
+<div class="gd-section pad-small"> 
+    <p>...they're the EXACT SAME code as these 4...</p>
+    <div class="gd-3 gd-example"><p>Example Content</p></div>
+    <div class="gd-3 gd-example"><p>Example Content</p></div>
+    <div class="gd-3 gd-example"><p>Example Content</p></div>
+    <div class="gd-3 gd-example"><p>Example Content</p></div>
+    <p>...the only difference is that the first set is inside a gd-center div and the second set is not.</p>
+    <p>And try resizing your browser window width. Notice the difference? The first set does not resize since they're in a parent element with a fixed width. The second set does resize since they're not contained within anything that has a width specified.</p>
+</div>
+
+
+<div class="gd-section pad-small"> 
+  <div class="gd-center">
+    <h4>Other examples...</h4>
+    <p>Again, these: </p>
+    <div class="gd-section"> 
+      <div class="gd-2 gd-example"><p>2 Example Content</p></div>
+      <div class="gd-4 gd-example"><p>4 Example Content</p></div>
+      <div class="gd-6 gd-example"><p>6 Example Content</p></div>
+    </div>
+    <div class="gd-section"> 
+      <div class="gd-5 gd-example"><p>5 Example Content</p></div>
+      <div class="gd-7 gd-example"><p>7 Example Content</p></div>
+    </div>
+    <div class="gd-section"> 
+      <div class="gd-4 gd-example"><p>4 Example Content</p></div>
+      <div class="gd-4 gd-example"><p>4 Example Content</p></div>
+      <div class="gd-4 gd-example"><p>4 Example Content</p></div>
+    </div>
+  </div>
+</div>
+
+<div class="gd-section pad-small"> 
+    <p>...are the same as these.</p>
+    <div class="gd-section"> 
+      <div class="gd-2 gd-example"><p>2 Example Content</p></div>
+      <div class="gd-4 gd-example"><p>4 Example Content</p></div>
+      <div class="gd-6 gd-example"><p>6 Example Content</p></div>
+    </div>
+    <div class="gd-section"> 
+      <div class="gd-5 gd-example"><p>5 Example Content</p></div>
+      <div class="gd-7 gd-example"><p>7 Example Content</p></div>
+    </div>
+    <div class="gd-section"> 
+      <div class="gd-4 gd-example"><p>4 Example Content</p></div>
+      <div class="gd-4 gd-example"><p>4 Example Content</p></div>
+      <div class="gd-4 gd-example"><p>4 Example Content</p></div>
+    </div>
+</div>
+
+
+
+
+<div class="gd-section footer">
+  <h4>Footer</h4>
+  <p>Example of a footer that is full-width. Content sits right to the edge of the screen.</p>
+</div>
+
+
+<!-- 
+End Site Content 
+-->
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="//ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+<script>window.jQuery || document.write('<script src="js/vendor/jquery-1.10.2.min.js"><\/script>')</script>
+<script src="js/plugins.js"></script>
+<script src="js/main.js"></script>
+
+<!-- Google Analytics: change UA-XXXXX-X to be your site's ID. -->
+<script>
+  (function(b,o,i,l,e,r){b.GoogleAnalyticsObject=l;b[l]||(b[l]=
+    function(){(b[l].q=b[l].q||[]).push(arguments)});b[l].l=+new Date;
+  e=o.createElement(i);r=o.getElementsByTagName(i)[0];
+  e.src='//www.google-analytics.com/analytics.js';
+  r.parentNode.insertBefore(e,r)}(window,document,'script','ga'));
+  ga('create','UA-XXXXX-X');ga('send','pageview');
+</script>
+</body>
+</html>
